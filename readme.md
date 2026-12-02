@@ -17,10 +17,11 @@ Hi ! I am Jony.
  
   <br />
 
- <!-- ANIMATED SNAKE BANNER -->
+<!-- DEVOPS INFRASTRUCTURE PIPELINE BANNER -->
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Jonyweb24/Jonyweb24/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake" width="100%" />
+  <img src="https://raw.githubusercontent.com/Jonyweb24/Jonyweb24/output/devops-infra-banner.svg" alt="DevOps & Infrastructure Pipeline" width="100%" />
 </p>
+ 
 </div>
 
 ---
