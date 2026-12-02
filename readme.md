@@ -27,10 +27,12 @@ Hi ! I am Jony.
 
 ### 🛠️ DevOps & Infrastructure Stack
 
-#### 🚀 Primary Focus (Infrastructure & Tools)
+#### 🚀 Main Focus (Infrastructure & Tools)
+
 <p align="center">
   <img src="https://img.shields.io/badge/Linux-000000?style=for-the-badge&logo=linux&logoColor=FFD700" alt="Linux" />
   <img src="https://img.shields.io/badge/Docker-000000?style=for-the-badge&logo=docker&logoColor=FFD700" alt="Docker" />
+  <img src="https://img.shields.io/badge/Kubernetes-000000?style=for-the-badge&logo=kubernetes&logoColor=FFD700" alt="Kubernetes" />
   <img src="https://img.shields.io/badge/GitHub_Actions-000000?style=for-the-badge&logo=githubactions&logoColor=FFD700" alt="GitHub Actions" />
   <img src="https://img.shields.io/badge/Ansible-000000?style=for-the-badge&logo=ansible&logoColor=FFD700" alt="Ansible" />
   <img src="https://img.shields.io/badge/Terraform-000000?style=for-the-badge&logo=terraform&logoColor=FFD700" alt="Terraform" />
@@ -38,7 +40,6 @@ Hi ! I am Jony.
   <img src="https://img.shields.io/badge/Grafana-000000?style=for-the-badge&logo=grafana&logoColor=FFD700" alt="Grafana" />
   <img src="https://img.shields.io/badge/SonarQube-000000?style=for-the-badge&logo=sonarqube&logoColor=FFD700" alt="SonarQube" />
 </p>
-
 #### 🌐 Web Technologies (Foundational / Supporting)
 <p align="center">
   <img src="https://img.shields.io/badge/HTML5-000000?style=flat-square&logo=html5&logoColor=FFD700" alt="HTML5" />
@@ -56,8 +57,10 @@ Hi ! I am Jony.
 
 ### 📋 Objectives & Focus Areas
 
+### 📋 Objectives & Focus Areas
+
 - 🔭 **Target Roles:** Junior DevOps Engineer / DevOps Intern / SRE Intern
-- ⚡ **Hands-on Practice:** Automating workflows with GitHub Actions, containerizing apps with Docker, and provisioning infrastructure using Ansible & Terraform.
+- ⚡ **Hands-on Practice:** Automating workflows with GitHub Actions, containerizing and orchestrating apps with Docker & Kubernetes, and provisioning infrastructure using Ansible & Terraform.
 - 📈 **Observability:** Setting up monitoring dashboards with Prometheus + Grafana.
 - 🎓 **Learning Roadmap:** Deep-diving into production Kubernetes (Deployments, Services, Helm).
 
