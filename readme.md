@@ -8,14 +8,13 @@ Hi ! I am Jony.
   <p align="center">
     <b>Focused on Infrastructure Automation, Containerization & System Monitoring</b>
   </p>
-
-  <!-- STATUS BADGES -->
+<!-- STATUS BADGES -->
   <p align="center">
-    <img src="https://img.shields.io/badge/Goal-Junior%20DevOps%20%2F%20Internship-FFD700?style=for-the-badge&logoColor=000000&labelColor=000000" />
-    <img src="https://img.shields.io/badge/Focus-Linux%20%26%20Containers-FFD700?style=for-the-badge&logoColor=000000&labelColor=000000" />
-    <img src="https://img.shields.io/badge/Learning-Terraform%20%26%20Kubernetes-FFD700?style=for-the-badge&logoColor=000000&labelColor=000000" />
+    <img src="https://img.shields.io/badge/Goal-Junior%20DevOps%20%2F%20SRE-FFD700?style=for-the-badge&logoColor=000000&labelColor=000000" alt="Goal: Junior DevOps / SRE" />
+    <img src="https://img.shields.io/badge/Focus-IaC%2C%20Containers%20%26%20CI%2FCD-FFD700?style=for-the-badge&logoColor=000000&labelColor=000000" alt="Focus: IaC, Containers & CI/CD" />
+    <img src="https://img.shields.io/badge/Building-Terraform%2C%20K8s%20%26%20AWS%20Labs-FFD700?style=for-the-badge&logoColor=000000&labelColor=000000" alt="Building: Terraform, K8s & AWS Labs" />
   </p>
-
+ 
   <br />
 
   <!-- ANIMATED SNAKE BANNER -->
