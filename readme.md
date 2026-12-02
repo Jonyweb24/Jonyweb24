@@ -17,9 +17,10 @@ Hi ! I am Jony.
  
   <br />
 
-  <!-- ANIMATED SNAKE BANNER -->
-  <img src="https://raw.githubusercontent.com/YOUR-USERNAME/YOUR-USERNAME/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake" width="100%" />
-
+ <!-- ANIMATED SNAKE BANNER -->
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Jonyweb24/Jonyweb24/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake" width="100%" />
+</p>
 </div>
 
 ---
