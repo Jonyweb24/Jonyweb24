@@ -1,0 +1,85 @@
+<svg width="900" height="170" viewBox="0 0 900 170" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    .bg { fill: #0d1117; stroke: #FFD700; stroke-width: 1.5; rx: 12; }
+    .title { font: 700 14px 'Segoe UI', Ubuntu, Sans-Serif; fill: #FFD700; letter-spacing: 2px; }
+    .label { font: 600 11px 'Segoe UI', Ubuntu, Sans-Serif; fill: #f0f6fc; text-anchor: middle; }
+    .sub { font: 400 9px 'Segoe UI', Ubuntu, Sans-Serif; fill: #8b949e; text-anchor: middle; }
+    .node { fill: #161b22; stroke: #FFD700; stroke-width: 1.5; rx: 8; }
+    .pipe { stroke: #FFD700; stroke-width: 2; stroke-dasharray: 6 6; animation: flow 1.5s linear infinite; }
+    .pulse { animation: glow 2.4s ease-in-out infinite; }
+    @keyframes flow { to { stroke-dashoffset: -12; } }
+    @keyframes glow { 0%, 100% { stroke-opacity: 0.45; } 50% { stroke-opacity: 1; } }
+  </style>
+
+  <rect x="2" y="2" width="896" height="166" class="bg"/>
+  <text x="450" y="28" text-anchor="middle" class="title">DEVOPS &amp; INFRASTRUCTURE AUTOMATION PIPELINE</text>
+
+  <!-- Animated Pipeline Connector -->
+  <line x1="85" y1="88" x2="815" y2="88" class="pipe"/>
+
+  <!-- Row of 9 Core Tools -->
+  <!-- 1. Linux -->
+  <g transform="translate(22, 52)">
+    <rect width="84" height="72" class="node pulse"/>
+    <text x="42" y="32" class="label">LINUX</text>
+    <text x="42" y="50" class="sub">OS &amp; Shell</text>
+  </g>
+
+  <!-- 2. Docker -->
+  <g transform="translate(118, 52)">
+    <rect width="84" height="72" class="node pulse"/>
+    <text x="42" y="32" class="label">DOCKER</text>
+    <text x="42" y="50" class="sub">Containers</text>
+  </g>
+
+  <!-- 3. Kubernetes -->
+  <g transform="translate(214, 52)">
+    <rect width="84" height="72" class="node pulse"/>
+    <text x="42" y="32" class="label">K8S</text>
+    <text x="42" y="50" class="sub">Orchestration</text>
+  </g>
+
+  <!-- 4. Terraform -->
+  <g transform="translate(310, 52)">
+    <rect width="84" height="72" class="node pulse"/>
+    <text x="42" y="32" class="label">TERRAFORM</text>
+    <text x="42" y="50" class="sub">IaC</text>
+  </g>
+
+  <!-- 5. Ansible -->
+  <g transform="translate(406, 52)">
+    <rect width="84" height="72" class="node pulse"/>
+    <text x="42" y="32" class="label">ANSIBLE</text>
+    <text x="42" y="50" class="sub">Config Mgmt</text>
+  </g>
+
+  <!-- 6. GitHub Actions -->
+  <g transform="translate(502, 52)">
+    <rect width="84" height="72" class="node pulse"/>
+    <text x="42" y="32" class="label">GH ACTIONS</text>
+    <text x="42" y="50" class="sub">CI/CD</text>
+  </g>
+
+  <!-- 7. SonarQube -->
+  <g transform="translate(598, 52)">
+    <rect width="84" height="72" class="node pulse"/>
+    <text x="42" y="32" class="label">SONARQUBE</text>
+    <text x="42" y="50" class="sub">Code Quality</text>
+  </g>
+
+  <!-- 8. Prometheus -->
+  <g transform="translate(694, 52)">
+    <rect width="84" height="72" class="node pulse"/>
+    <text x="42" y="32" class="label">PROMETHEUS</text>
+    <text x="42" y="50" class="sub">Metrics</text>
+  </g>
+
+  <!-- 9. Grafana -->
+  <g transform="translate(790, 52)">
+    <rect width="84" height="72" class="node pulse"/>
+    <text x="42" y="32" class="label">GRAFANA</text>
+    <text x="42" y="50" class="sub">Dashboards</text>
+  </g>
+
+  <text x="450" y="150" text-anchor="middle" class="sub">Code → Build → Provision → Configure → Orchestrate → Observe</text>
+</svg>
